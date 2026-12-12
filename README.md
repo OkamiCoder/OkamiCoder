@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./okami-banner.png" alt="Okami Banner" width="100%"> 
-</p>
+</p> 
   
 # 👋 Hi there, I am Okami!    
  
