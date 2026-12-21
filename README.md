@@ -8,7 +8,7 @@ I am a 16 year old **Web & CLI Developer** focused on building fast, automated t
      
 ---    
       
-### 🚀 What I Do. 
+### 🚀 What I Do
 - 🌐 **Web Development:** Creating responsive frontend interfaces and basic backend systems. 
 - 💻 **CLI Tools:** Designing powerful Command Line Interfaces to automate tasks and build utilities.
 - ⚡ **Current Focus:** Leveling up software architecture, learning performance optimization, and open-source.
@@ -17,9 +17,9 @@ I am a 16 year old **Web & CLI Developer** focused on building fast, automated t
 
 ### 🧰 Tech Stack & Tools
  
-- **Languages:** JavaScript, Bash, Python.
-- **Web Tech:** HTML5, CSS, VueJS
-- **Tools & OS:** Git, CachyOs, Docker, VS Code, Vim, Zed
+- **Languages:** TypeScript, JavaScript, Bash, Python.
+- **Web Tech:** HTML5, CSS, VueJS, React
+- **Tools & OS:** Git, CachyOS, Docker, VS Code, Vim, Zed
 
 ---
 
